@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Heretic's Broadside — Three Satirical Folk Music Videos</title>
+  <meta name="description" content="Milking Bulls for Buttermilk, Pancake in a Snow-Globe, and Two by Two in a Wooden Tub — three animated outlaw-folk ballads mocking creationism, flat-earthers, and Noah's Ark." />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="The Heretic's Broadside — Three Satirical Folk Music Videos" />
+  <meta property="og:description" content="Milking Bulls for Buttermilk, Pancake in a Snow-Globe, and Two by Two in a Wooden Tub — three animated outlaw-folk ballads." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ec92009.github.io/folk-satire/" />
+  <meta property="og:image" content="https://ec92009.github.io/folk-satire/posters/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Heretic's Broadside — three woodcut panels showing Milking Bulls, Pancake Earth, and Noah's Tub" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Heretic's Broadside — Three Satirical Folk Music Videos" />
+  <meta name="twitter:description" content="Three animated outlaw-folk ballads: creationism, flat-earthers, and Noah's Ark." />
+  <meta name="twitter:image" content="https://ec92009.github.io/folk-satire/posters/og-card.jpg" />
+
+  <meta name="theme-color" content="#f3e7cf" />
+
+  <!-- Inline woodcut-style SVG favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23f3e7cf' stroke='%231f1711' stroke-width='4'/%3E%3Crect x='6' y='6' width='52' height='52' rx='3' fill='none' stroke='%23b07d2b' stroke-width='2'/%3E%3Ccircle cx='32' cy='25' r='11' fill='none' stroke='%238f2d1e' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='25' r='3' fill='%231f1711'/%3E%3Cpath d='M32 36v20M28 52h8' stroke='%231f1711' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M18 18l-5-4M46 18l5-4M20 46l8-6M44 46l-8-6' stroke='%231f1711' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-frame">
+    <div class="page-inner">
+
+      <!-- Masthead -->
+      <header class="masthead">
+        <p class="eyebrow">No. I &ndash; III &bull; Outlaw Folk Satire &bull; Animated Trilogy</p>
+        <h1 class="site-title">The Heretic&rsquo;s Broadside</h1>
+        <p class="site-subtitle">Three stomping fiddle-and-banjo ballads poking holes in tall tales&mdash;illustrated in ink, mud, and brass.</p>
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-rule"></span>
+          <span class="ornament-diamond">&#9670;</span>
+          <span class="ornament-rule"></span>
+        </div>
+      </header>
+
+      <!-- Featured Video Theater -->
+      <main>
+        <section class="theater" aria-label="Featured music video player">
+          <div class="screen-mat">
+            <div class="video-wrap">
+              <video
+                id="videoPlayer"
+                controls
+                playsinline
+                preload="metadata"
+                poster="posters/milking-bulls.jpg"
+              >
+                Your browser does not support HTML5 video playback.
+              </video>
+            </div>
+          </div>
+
+          <div class="now-playing-card">
+            <div class="np-header">
+              <div class="np-title-block">
+                <div class="np-badges">
+                  <span id="trackNum" class="badge badge-num">Ballad I</span>
+                  <span id="trackTopic" class="badge badge-topic">Creationism</span>
+                  <span id="trackMeta" class="meta-line">A minor &middot; 134 BPM &middot; 2:20</span>
+                </div>
+                <h2 id="trackTitle" class="np-title">Milking Bulls for Buttermilk</h2>
+                <p id="trackNote" class="np-note"></p>
+              </div>
+            </div>
+
+            <!-- Controls Bar -->
+            <div class="controls-bar">
+              <div class="control-group">
+                <button id="prevBtn" class="btn" type="button" aria-label="Previous ballad">
+                  <span aria-hidden="true">&larr;</span> Prev
+                </button>
+                <button id="nextBtn" class="btn" type="button" aria-label="Next ballad">
+                  Next <span aria-hidden="true">&rarr;</span>
+                </button>
+                <label class="autoplay-toggle" for="autoplayCheck">
+                  <input id="autoplayCheck" type="checkbox" checked />
+                  <span>Play next automatically</span>
+                </label>
+              </div>
+
+              <div class="control-group control-actions">
+                <button id="audioToggleBtn" class="btn btn-secondary" type="button" aria-expanded="false" aria-controls="audioDrawer">
+                  Audio Only
+                </button>
+                <button id="shareBtn" class="btn btn-accent" type="button">
+                  Share / Copy Link
+                </button>
+                <a id="downloadVideoLink" class="btn btn-link" href="videos/milking-bulls.mp4" download>
+                  MP4
+                </a>
+                <a id="downloadAudioLink" class="btn btn-link" href="audio/milking-bulls.mp3" download>
+                  MP3
+                </a>
+              </div>
+            </div>
+
+            <!-- Inline Audio-Only Drawer -->
+            <div id="audioDrawer" class="audio-drawer" hidden>
+              <div class="audio-drawer-inner">
+                <span class="audio-label">Audio Only &mdash; <strong id="audioTrackLabel">Milking Bulls for Buttermilk</strong></span>
+                <audio id="audioPlayer" controls preload="none">
+                  Your browser does not support HTML5 audio playback.
+                </audio>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3-Track Playlist Strip -->
+        <section class="playlist-section" aria-labelledby="playlistHeading">
+          <div class="section-head">
+            <h2 id="playlistHeading" class="section-title">The Complete Trilogy</h2>
+            <span class="section-meta">3 Ballads &middot; 6:59 Total</span>
+          </div>
+          <div id="playlistGrid" class="playlist-grid" role="list"></div>
+        </section>
+
+        <!-- Canonical Lyrics Sheet -->
+        <section class="lyrics-section" aria-labelledby="lyricsHeading">
+          <div class="lyrics-head">
+            <div>
+              <p class="eyebrow eyebrow-sm">Broadside Text</p>
+              <h2 id="lyricsHeading" class="section-title">Lyrics &mdash; <span id="lyricsTrackTitle">Milking Bulls for Buttermilk</span></h2>
+            </div>
+            <button id="toggleLyricsBtn" class="btn btn-secondary" type="button" aria-expanded="true" aria-controls="lyricsBody">
+              Hide Lyrics
+            </button>
+          </div>
+          <div id="lyricsBody" class="lyrics-body"></div>
+        </section>
+      </main>
+
+      <!-- Footer Colophon -->
+      <footer class="colophon">
+        <div class="ornament ornament-sm" aria-hidden="true">
+          <span class="ornament-rule"></span>
+          <span class="ornament-diamond">&#10022;</span>
+          <span class="ornament-rule"></span>
+        </div>
+        <p class="colophon-text">
+          Set in woodcut ink &amp; barnburner folk. Direct links work for any single ballad above.
+        </p>
+        <div class="colophon-actions">
+          <button id="copyTrilogyBtn" class="btn btn-secondary" type="button">
+            Copy Full Trilogy Link
+          </button>
+          <a class="btn btn-link" href="https://github.com/ec92009/folk-satire" target="_blank" rel="noopener noreferrer">
+            View Source
+          </a>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
